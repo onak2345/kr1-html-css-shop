@@ -1,11 +1,10 @@
-// Данные учебного магазина «Ароматека»: объект товара (ПР15)
+// Данные учебного магазина «Технодом»: объект товара (ПР15)
 const product = {
   id: 1,
-  title: 'Baccarat Rouge 540',
-  brand: 'Maison Francis Kurkdjian',
-  category: 'oriental',
-  price: 24900,
+  title: 'Кофемашина Barista Home',
+  category: 'coffee',
+  price: 19990,
   discountPercent: 10,
-  rating: 4.9,
+  rating: 4.7,
   isAvailable: true
 };

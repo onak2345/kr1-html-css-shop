@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Подобрать аромат — Ароматека</title>
-  <meta name="description" content="Форма заявки на подбор аромата: расскажите о своих предпочтениях.">
+  <title>Заявка — Технодом</title>
+  <meta name="description" content="Форма заявки на бытовую технику: выберите модель и оставьте контакты.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <script src="js/data.js" defer></script>
@@ -17,7 +17,7 @@
   <a class="skip-link" href="#main">Перейти к основному содержимому</a>
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">Аромат<span class="site-header__logo-accent">ека</span><small class="site-header__tagline">Гид по миру ароматов</small></a>
+      <a class="site-header__logo" href="index.html">Техно<span class="site-header__logo-accent">дом</span><small class="site-header__tagline">Техника для вашего дома</small></a>
       <nav class="site-nav" aria-label="Основная навигация">
         <ul class="site-nav__list">
           <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
@@ -26,21 +26,21 @@
           <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
-      <a class="button button--small site-header__cta" href="order.html">Подобрать аромат <span aria-hidden="true">↗</span></a>
+      <a class="button button--small site-header__cta" href="order.html">Оставить заявку <span aria-hidden="true">↗</span></a>
     </div>
   </header>
   <main id="main">
       <nav class="breadcrumbs" aria-label="Хлебные крошки">
         <ol class="breadcrumbs__list">
           <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
-          <li class="breadcrumbs__item" aria-current="page">Подбор аромата</li>
+          <li class="breadcrumbs__item" aria-current="page">Заявка</li>
         </ol>
       </nav>
     <section class="page-hero">
       <div class="container">
-        <p class="eyebrow">Подбор аромата</p>
-        <h1 class="page-hero__title">Подберём аромат <em>для вас</em></h1>
-        <p class="page-hero__text">Расскажите, какие ароматы вам близки, и мы свяжемся с вами с подборкой. Поля, отмеченные звёздочкой, обязательны.</p>
+        <p class="eyebrow">Заявка</p>
+        <h1 class="page-hero__title">Оставьте заявку <em>на товар</em></h1>
+        <p class="page-hero__text">Выберите модель и оставьте контакты, менеджер свяжется с вами. Поля, отмеченные звёздочкой, обязательны.</p>
       </div>
     </section>
     <div class="container section">
@@ -62,32 +62,29 @@
           <input class="order-form__input" id="order-date" name="date" type="date">
         </div>
         <div class="order-form__group">
-          <label class="order-form__label" for="order-scent">Какие ароматы вам близки? *</label>
-          <select class="order-form__select" id="order-scent" name="scent" required>
-            <option value="" selected disabled>Выберите направление</option>
-            <option>Цветочные и нежные</option>
-            <option>Свежие и цитрусовые</option>
-            <option>Древесные и пряные</option>
-            <option>Восточные и сладкие</option>
-            <option>Пока не знаю — хочу исследовать</option>
+          <label class="order-form__label" for="order-category">Что вас интересует? *</label>
+          <select class="order-form__select" id="order-category" name="category" required>
+            <option value="" selected disabled>Выберите категорию</option>
+            <option>Кофемашины</option>
+            <option>Блендеры и миксеры</option>
+            <option>Чайники и тостеры</option>
+            <option>Мультиварки</option>
+            <option>Пока не знаю — нужна консультация</option>
           </select>
         </div>
         <div class="order-form__group">
-          <label class="order-form__label" for="order-product">Интересующий аромат</label>
+          <label class="order-form__label" for="order-product">Интересующая модель</label>
           <select class="order-form__select" id="order-product" name="product">
-            <option>Baccarat Rouge 540</option>
-            <option>Libre Eau de Parfum</option>
-            <option>Wood Sage & Sea Salt</option>
-            <option>Chance Eau Tendre</option>
-            <option>Oud Wood</option>
-            <option>Colonia</option>
-            <option>Sauvage Eau de Toilette</option>
-            <option>Neroli Portofino</option>
-            <option>Lost Cherry</option>
+            <option>Кофемашина Barista Home</option>
+            <option>Блендер PowerMix 900</option>
+            <option>Чайник Smart Kettle</option>
+            <option>Тостер Crispy Two</option>
+            <option>Миксер Whisk Pro</option>
+            <option>Мультиварка Cook Easy</option>
           </select>
         </div>
         <div class="order-form__group order-form__group--wide">
-          <label class="order-form__label" for="order-comment">Пожелания</label>
+          <label class="order-form__label" for="order-comment">Комментарий</label>
           <textarea class="order-form__textarea" id="order-comment" name="comment" maxlength="500"></textarea>
         </div>
         <div class="order-form__group order-form__group--wide order-form__group--check">
@@ -104,24 +101,24 @@
   <footer class="site-footer">
     <div class="site-footer__inner">
       <div class="site-footer__about">
-        <p class="site-footer__logo">Аромат<span class="site-header__logo-accent">ека</span></p>
-        <p class="site-footer__text">Ваш личный гид по миру парфюмерии. Учебный проект.</p>
+        <p class="site-footer__logo">Техно<span class="site-header__logo-accent">дом</span></p>
+        <p class="site-footer__text">Бытовая техника для кухни и дома: выбирайте, сравнивайте, оставляйте заявку.</p>
       </div>
       <nav class="footer-nav" aria-label="Навигация в подвале">
         <h2 class="footer-nav__title">Разделы</h2>
         <ul class="footer-nav__list">
           <li><a class="footer-nav__link" href="index.html">Главная</a></li>
           <li><a class="footer-nav__link" href="catalog.html">Каталог</a></li>
-          <li><a class="footer-nav__link" href="index.html#advantages">Почему Ароматека</a></li>
-          <li><a class="footer-nav__link" href="index.html#popular">Выбор редакции</a></li>
+          <li><a class="footer-nav__link" href="index.html#advantages">Почему Технодом</a></li>
+          <li><a class="footer-nav__link" href="index.html#popular">Популярные товары</a></li>
         </ul>
       </nav>
       <div class="site-footer__contacts">
         <h2 class="footer-nav__title">Контакты</h2>
-        <p class="site-footer__text"><a class="footer-nav__link" href="mailto:hello@aromateka.ru">hello@aromateka.ru</a></p>
+        <p class="site-footer__text"><a class="footer-nav__link" href="mailto:hello@technodom.example">hello@technodom.example</a></p>
       </div>
     </div>
-    <p class="site-footer__copy">&copy; 2026 Ароматека. Учебный проект. Комаров Никита К., ЭФБО-10-25</p>
+    <p class="site-footer__copy">&copy; 2026 Технодом. Все права защищены.</p>
   </footer>
   <button class="back-to-top" type="button" aria-label="Наверх" hidden><span aria-hidden="true">↑</span></button>
 </body>

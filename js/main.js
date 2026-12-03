@@ -47,16 +47,11 @@ console.log('Статус:', getProductStatus(product));
 console.log('Высокий рейтинг и есть скидка:', isHighRated);
 console.log(productSummary);
 
-// Безопасный вывод на страницу через textContent (на страницах без блока элементов нет)
-const messageElement = document.querySelector('.js-message');
+// Безопасный вывод на странице товара через textContent (на других страницах элемента нет)
 const productOutputElement = document.querySelector('.product-output');
 
-if (messageElement) {
-  messageElement.textContent = 'JavaScript подключён корректно.';
-}
-
 if (productOutputElement) {
-  productOutputElement.textContent = productSummary;
+  productOutputElement.textContent = `Цена со скидкой ${product.discountPercent}%: ${formatPrice(finalPrice)} (${getProductStatus(product).toLowerCase()})`;
 }
 
 // ===== Модальное окно заявки и кнопка «Наверх» =====

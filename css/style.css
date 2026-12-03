@@ -1,19 +1,19 @@
 /* ===== Переменные ===== */
 :root {
-  --color-text: #292522;
-  --color-muted: #6b625b;
-  --color-accent: #8a5a4f;
-  --color-accent-light: #d9b9ad;
-  --color-paper: #f8f5f0;
-  --color-cream: #eee7de;
-  --color-line: #e4dcd2;
-  --color-dark: #302a26;
-  --color-dark-hover: #8c655c;
+  --color-text: #1b2430;
+  --color-muted: #53606d;
+  --color-accent: #1f5f8b;
+  --color-accent-light: #a9c7de;
+  --color-paper: #f1f5f9;
+  --color-cream: #e1eaf2;
+  --color-line: #d8e1ea;
+  --color-dark: #1b2836;
+  --color-dark-hover: #2a5d8a;
   --color-white: #ffffff;
   --color-danger: #b00020;
   --color-success: #0b6b3a;
-  --font-serif: "Playfair Display", Georgia, serif;
-  --font-sans: "DM Sans", Arial, sans-serif;
+  --font-serif: "Montserrat", Arial, sans-serif;
+  --font-sans: "Inter", Arial, sans-serif;
   --space-xs: 8px;
   --space-sm: 12px;
   --space-md: 16px;
@@ -21,7 +21,7 @@
   --space-xl: 48px;
   --radius-sm: 2px;
   --radius-md: 4px;
-  --shadow-card: 0 18px 50px rgb(54 39 31 / 0.12);
+  --shadow-card: 0 18px 40px rgb(27 40 54 / 0.14);
 }
 
 /* ===== Сброс стилей ===== */
@@ -44,8 +44,8 @@ body {
 a { color: var(--color-accent); }
 a:hover { color: var(--color-dark-hover); }
 
-h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; line-height: 1.15; letter-spacing: -0.02em; }
-h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; }
+h1 em, h2 em { font-style: normal; color: var(--color-accent); }
 
 .container { width: min(100% - 32px, 1200px); margin-inline: auto; }
 
@@ -93,8 +93,8 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
 
 /* ===== Шапка и навигация (БЭМ: site-header, site-nav) ===== */
 .site-header {
-  background-color: rgb(250 248 245 / 0.96);
-  border-bottom: 1px solid rgb(50 40 32 / 0.1);
+  background-color: rgb(255 255 255 / 0.96);
+  border-bottom: 1px solid rgb(27 40 54 / 0.12);
 }
 
 .site-header__inner {
@@ -113,14 +113,14 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
   font-size: 1.75rem;
   font-weight: 600;
   line-height: 1;
-  letter-spacing: -0.05em;
+  letter-spacing: -0.04em;
   color: var(--color-text);
   text-decoration: none;
 }
 
 .site-header__logo:hover { color: var(--color-text); }
 .site-header__logo-accent { color: var(--color-accent); }
-.site-footer .site-header__logo-accent { color: #e2b3a4; }
+.site-footer .site-header__logo-accent { color: #8fc1e8; }
 .site-header__tagline {
   display: block;
   margin-top: 6px;
@@ -140,7 +140,7 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
   font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.03em;
-  color: #514b46;
+  color: #2e3a47;
   text-decoration: none;
   border-bottom: 2px solid transparent;
 }
@@ -181,7 +181,7 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
   letter-spacing: 0.04em;
   color: var(--color-text);
   text-decoration: none;
-  border-bottom: 1px solid #b89a8d;
+  border-bottom: 1px solid #7fa3bf;
 }
 .text-link:hover { color: var(--color-accent); }
 
@@ -194,7 +194,7 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
 .hero { background-color: var(--color-paper); padding-block: var(--space-xl); overflow: hidden; }
 .hero__inner { display: grid; gap: var(--space-xl); align-items: center; }
 .hero__content { display: grid; gap: var(--space-md); justify-items: start; }
-.hero__title { margin: 0; font-size: clamp(2.5rem, 9vw, 4.75rem); line-height: 1.07; letter-spacing: -0.04em; }
+.hero__title { margin: 0; font-size: clamp(2.25rem, 8vw, 4rem); line-height: 1.1; letter-spacing: -0.03em; }
 .hero__text { max-width: 480px; margin: 0; color: var(--color-muted); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
 .hero__counter { margin: 0; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-muted); }
@@ -203,7 +203,7 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
 .hero__image { display: block; width: 100%; height: auto; }
 
 /* ===== Семейства ароматов ===== */
-.families { color: #f4eae1; background-color: var(--color-dark); }
+.families { color: #e8f0f7; background-color: var(--color-dark); }
 .families__list { display: flex; flex-wrap: wrap; justify-content: space-around; gap: var(--space-sm) var(--space-lg); padding: 16px 0; margin-block: 0; list-style: none; font-size: 0.6875rem; letter-spacing: 0.18em; text-transform: uppercase; }
 
 /* ===== Секции ===== */
@@ -215,7 +215,7 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
 .section__head .section__title { margin-bottom: 0; }
 
 .advantages { display: grid; gap: var(--space-md); padding: 0; margin: 0 0 var(--space-lg); list-style: none; }
-.advantages__item { position: relative; padding: 28px; background-color: #faf8f5; border: 1px solid #f0ebe5; }
+.advantages__item { position: relative; padding: 28px; background-color: #f7fafc; border: 1px solid #e3eaf1; }
 .advantages__number { position: absolute; top: 22px; right: 24px; font-size: 0.75rem; color: var(--color-muted); }
 .advantages__icon { display: block; margin-bottom: var(--space-md); font-family: var(--font-serif); font-size: 2rem; color: var(--color-accent); }
 .advantages__title { margin-bottom: var(--space-xs); font-size: 1.375rem; }
@@ -235,7 +235,7 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
   min-width: 0;
   overflow: hidden;
   background-color: var(--color-white);
-  border: 1px solid #eee8e1;
+  border: 1px solid #e0e8ef;
   transition: transform 0.3s, box-shadow 0.3s;
 }
 
@@ -251,7 +251,7 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #5b463d;
+  color: #1f4e73;
   background-color: rgb(255 255 255 / 0.9);
   border: 1px solid rgb(95 73 61 / 0.2);
   border-radius: var(--radius-sm);
@@ -263,14 +263,14 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
 .product-card__image { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
 .product-card__body { display: flex; flex: 1; flex-direction: column; padding: 22px; }
 .product-card__brand { margin-bottom: var(--space-xs); font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.12em; color: var(--color-accent); }
-.product-card__title { margin-bottom: var(--space-xs); font-size: 1.5rem; overflow-wrap: anywhere; }
+.product-card__title { margin-bottom: var(--space-xs); font-size: 1.25rem; overflow-wrap: anywhere; }
 .product-card__link { color: var(--color-text); text-decoration: none; }
 .product-card__link:hover { color: var(--color-accent); }
 .product-card__description { margin-bottom: var(--space-md); font-size: 0.875rem; color: var(--color-muted); }
-.product-card__meta { display: flex; justify-content: space-between; gap: var(--space-sm); padding: 12px 0; margin-bottom: var(--space-sm); margin-top: auto; border-block: 1px solid #eee8e1; }
+.product-card__meta { display: flex; justify-content: space-between; gap: var(--space-sm); padding: 12px 0; margin-bottom: var(--space-sm); margin-top: auto; border-block: 1px solid #e0e8ef; }
 .product-card__meta dt { font-size: 0.75rem; color: var(--color-muted); }
 .product-card__meta dd { margin: 2px 0 0; font-size: 0.875rem; font-weight: 700; }
-.product-card__price { margin-bottom: var(--space-sm); font-family: var(--font-serif); font-size: 1.375rem; font-weight: 600; }
+.product-card__price { margin-bottom: var(--space-sm); font-family: var(--font-serif); font-size: 1.375rem; font-weight: 700; }
 .product-card__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-sm); }
 
 /* ===== Каталог ===== */
@@ -287,12 +287,12 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
 /* ===== Страница аромата ===== */
 .product-page { display: grid; gap: var(--space-xl); align-items: start; }
 .product-page__image { display: block; width: 100%; height: auto; }
-.product-page__info { display: grid; gap: var(--space-md); justify-items: start; }
-.product-page__title { margin: 0; font-size: clamp(2.25rem, 7vw, 3.75rem); }
+.product-page__info { min-width: 0; display: grid; gap: var(--space-md); justify-items: start; }
+.product-page__title { margin: 0; font-size: clamp(1.875rem, 5vw, 3rem); overflow-wrap: anywhere; }
 .product-page__meta { width: 100%; margin: 0; }
 .product-page__price { margin: 0; font-family: var(--font-serif); font-size: 2rem; font-weight: 600; }
 .tags { display: flex; flex-wrap: wrap; gap: var(--space-xs); padding: 0; margin: 0; list-style: none; }
-.tags li { padding: 4px 12px; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #5b463d; background-color: var(--color-cream); }
+.tags li { padding: 4px 12px; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #1f4e73; background-color: var(--color-cream); }
 
 .notes { display: grid; gap: var(--space-md); padding: 0; margin: 0; list-style: none; }
 .notes__item { padding: 24px; background-color: var(--color-white); border: 1px solid var(--color-line); }
@@ -306,7 +306,7 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
 .product-table th,
 .product-table td { padding: var(--space-sm) var(--space-md); text-align: left; border: 1px solid var(--color-line); }
 .product-table thead th { background-color: var(--color-paper); }
-.product-table tbody th { font-weight: 700; background-color: #faf8f5; }
+.product-table tbody th { font-weight: 700; background-color: #f7fafc; }
 
 /* ===== FAQ ===== */
 .faq { display: grid; gap: var(--space-xs); }
@@ -363,23 +363,24 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
 .contacts-layout { display: grid; gap: var(--space-xl); }
 .contacts-list { padding-left: 1.25rem; }
 
-/* ===== Цитата ===== */
-.quote { padding-block: 72px; text-align: center; background-color: #e9ded5; }
-.quote__text { margin: 0; }
-.quote__text p { margin-bottom: var(--space-md); font-family: var(--font-serif); font-size: clamp(1.75rem, 5vw, 3rem); line-height: 1.25; }
-.quote__text em { color: var(--color-accent); }
-.quote__author { font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #6e5b50; }
+/* ===== Промо-блок ===== */
+.promo { padding-block: 56px; color: var(--color-white); background-color: var(--color-dark); }
+.promo__inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-lg); }
+.promo__title { margin: 0; font-size: clamp(1.75rem, 5vw, 2.75rem); }
+.promo__title em { color: #8fc1e8; }
+.button--light { color: var(--color-dark); background-color: var(--color-white); border-color: var(--color-white); }
+.button--light:hover { color: var(--color-white); }
 
 /* ===== Подвал ===== */
-.site-footer { padding: 56px 16px 24px; color: #f4eee8; background-color: var(--color-dark); }
+.site-footer { padding: 56px 16px 24px; color: #f2f6fa; background-color: var(--color-dark); }
 .site-footer__inner { display: grid; gap: var(--space-lg); width: min(100%, 1200px); margin-inline: auto; }
-.site-footer__logo { margin-bottom: var(--space-xs); font-family: var(--font-serif); font-size: 1.75rem; letter-spacing: -0.05em; }
-.site-footer__text { margin: 0; font-size: 0.875rem; color: #c6bbb2; }
+.site-footer__logo { margin-bottom: var(--space-xs); font-weight: 700; font-family: var(--font-serif); font-size: 1.75rem; letter-spacing: -0.04em; }
+.site-footer__text { margin: 0; font-size: 0.875rem; color: #c3d0dc; }
 .footer-nav__title { margin-bottom: var(--space-sm); font-size: 1.0625rem; }
 .footer-nav__list { padding: 0; margin: 0; list-style: none; }
-.footer-nav__link { display: inline-block; padding: 6px 0; font-size: 0.875rem; color: #d4c9c0; text-decoration: none; }
+.footer-nav__link { display: inline-block; padding: 6px 0; font-size: 0.875rem; color: #d3dee8; text-decoration: none; }
 .footer-nav__link:hover { color: var(--color-white); text-decoration: underline; }
-.site-footer__copy { width: min(100%, 1200px); padding-top: 18px; margin: var(--space-xl) auto 0; font-size: 0.75rem; color: #c6bbb2; border-top: 1px solid #514740; }
+.site-footer__copy { width: min(100%, 1200px); padding-top: 18px; margin: var(--space-xl) auto 0; font-size: 0.75rem; color: #c3d0dc; border-top: 1px solid #34465a; }
 
 /* ===== Кнопка «Наверх» ===== */
 .back-to-top {
@@ -399,5 +400,6 @@ h1 em, h2 em { font-weight: 400; color: var(--color-accent); }
 .back-to-top:hover { background-color: var(--color-dark-hover); }
 .back-to-top[hidden] { display: none; }
 
-/* ===== Блок «Аромат дня» (вывод JavaScript) ===== */
-.product-output { padding: var(--space-md); overflow-x: auto; white-space: pre-wrap; color: #f9fafb; background-color: #1f1a17; border-radius: var(--radius-md); }
+/* ===== Строка с итоговой ценой (вывод JavaScript через textContent) ===== */
+.product-output { margin: 0; font-weight: 700; color: var(--color-success); }
+.product-output:empty { display: none; }
