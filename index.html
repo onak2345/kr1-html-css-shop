@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Главная — Учебный магазин</title>
-  <meta name="description" content="Учебный интернет-магазин бытовой техники: популярные товары, преимущества и форма заявки.">
+  <title>Ароматека — гид по миру ароматов</title>
+  <meta name="description" content="Ароматека: каталог парфюмерии, разбор нот, стойкости и шлейфа. Подберите свой аромат.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <script src="js/data.js" defer></script>
@@ -14,115 +17,182 @@
   <a class="skip-link" href="#main">Перейти к основному содержимому</a>
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">Учебный магазин</a>
+      <a class="site-header__logo" href="index.html">Аромат<span class="site-header__logo-accent">ека</span><small class="site-header__tagline">Гид по миру ароматов</small></a>
       <nav class="site-nav" aria-label="Основная навигация">
         <ul class="site-nav__list">
-        <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Главная</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="index.html" aria-current="page">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="about.html">О нас</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
         </ul>
       </nav>
+      <a class="button button--small site-header__cta" href="order.html">Подобрать аромат <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-  <main id="main" class="main">
-
+  <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__content">
-        <h1 class="hero__title" id="hero-title">Учебный интернет-магазин бытовой техники</h1>
-        <p class="hero__text">Кофемашины, блендеры, чайники и другая техника для кухни. Выберите товар и оставьте заявку.</p>
-        <a class="button" href="catalog.html">Перейти в каталог</a>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Твоя история в запахе</p>
+          <h1 class="hero__title" id="hero-title">Аромат — это <em>невидимая</em> часть тебя.</h1>
+          <p class="hero__text">Откройте мир парфюмерии, в котором каждая нота имеет значение. Разбираем состав, объясняем стойкость и помогаем найти аромат, который звучит как вы.</p>
+          <div class="hero__actions">
+            <a class="button" href="catalog.html">Исследовать ароматы <span aria-hidden="true">↗</span></a>
+            <a class="button button--outline" href="#advantages">Узнать больше</a>
+          </div>
+          <p class="hero__counter"><strong>9</strong> ароматов в каталоге</p>
+        </div>
+        <picture class="hero__picture">
+          <source media="(min-width: 1200px)" srcset="images/hero-desktop.jpg">
+          <source media="(min-width: 768px)" srcset="images/hero-tablet.jpg">
+          <img class="hero__image" src="images/hero-mobile.jpg" width="480" height="600" alt="Три флакона парфюма разных размеров на тёплом розовом фоне">
+        </picture>
       </div>
-      <picture class="hero__picture">
-        <source media="(min-width: 1200px)" srcset="images/hero-desktop.jpg">
-        <source media="(min-width: 768px)" srcset="images/hero-tablet.jpg">
-        <img class="hero__image" src="images/hero-mobile.jpg" width="640" height="360" alt="Витрина учебного магазина бытовой техники">
-      </picture>
+    </section>
+
+    <section class="families" aria-label="Ароматические семейства">
+      <ul class="families__list container">
+        <li>Цветочные</li><li>Древесные</li><li>Восточные</li><li>Цитрусовые</li><li>Мускусные</li>
+      </ul>
     </section>
 
     <section class="section" id="advantages" aria-labelledby="advantages-title">
-      <h2 id="advantages-title">Преимущества</h2>
-      <ul class="advantages">
-        <li class="advantages__item"><h3 class="advantages__title">Быстрая доставка</h3><p>Привозим заказы в течение 2–3 дней.</p></li>
-        <li class="advantages__item"><h3 class="advantages__title">Гарантия</h3><p>На всю технику действует гарантия 12 месяцев.</p></li>
-        <li class="advantages__item"><h3 class="advantages__title">Поддержка</h3><p>Отвечаем на вопросы по телефону и e-mail.</p></li>
-      </ul>
+      <div class="container">
+        <p class="eyebrow">Почему Ароматека</p>
+        <h2 class="section__title" id="advantages-title">Чувствовать. <em>Понимать.</em> Выбирать.</h2>
+        <ul class="advantages">
+          <li class="advantages__item"><span class="advantages__number" aria-hidden="true">01</span><span class="advantages__icon" aria-hidden="true">✳</span><h3 class="advantages__title">Разбираем ноты</h3><p>Простым языком объясняем верхние, средние и базовые ноты каждого аромата.</p></li>
+          <li class="advantages__item"><span class="advantages__number" aria-hidden="true">02</span><span class="advantages__icon" aria-hidden="true">◷</span><h3 class="advantages__title">Объясняем стойкость</h3><p>Показываем, сколько часов держится аромат и насколько заметен его шлейф.</p></li>
+          <li class="advantages__item"><span class="advantages__number" aria-hidden="true">03</span><span class="advantages__icon" aria-hidden="true">♡</span><h3 class="advantages__title">Находим ваше</h3><p>Помогаем выбрать аромат под характер, сезон и повод.</p></li>
+        </ul>
+      </div>
     </section>
 
-    <div class="page-layout">
-      <section class="section" id="popular" aria-labelledby="popular-title">
-        <h2 id="popular-title">Популярные товары</h2>
-        <div class="products-grid">
-        <article class="product-card ">
-          <span class="product-card__badge">Хит</span>
-          <img class="product-card__image" src="images/product-1-640.jpg"
-           srcset="images/product-1-480.jpg 480w, images/product-1-640.jpg 640w, images/product-1-960.jpg 960w"
-           sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" width="640" height="480" loading="lazy" alt="Кофемашина Barista Home на светло-синем фоне">
-          <div class="product-card__body">
-            <h3 class="product-card__title"><a class="product-card__link" href="product.html">Кофемашина Barista Home</a></h3>
-            <p class="product-card__description">Рожковая кофемашина для дома</p>
-            <p class="product-card__price">19 990 руб.</p>
-            <button class="button product-card__order" type="button" data-product="Кофемашина Barista Home">Заказать</button>
+    <div class="section section--tinted">
+      <div class="container page-layout">
+        <section id="popular" aria-labelledby="popular-title">
+          <div class="section__head">
+            <div>
+              <p class="eyebrow">Выбор редакции</p>
+              <h2 class="section__title" id="popular-title">Ароматы, которые <em>запоминаются.</em></h2>
+            </div>
+            <a class="text-link" href="catalog.html">Весь каталог <span aria-hidden="true">↗</span></a>
           </div>
-        </article>
-        <article class="product-card ">
-          
-          <img class="product-card__image" src="images/product-2-640.jpg"
-           srcset="images/product-2-480.jpg 480w, images/product-2-640.jpg 640w, images/product-2-960.jpg 960w"
-           sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" width="640" height="480" loading="lazy" alt="Блендер PowerMix 900 на зелёном фоне">
-          <div class="product-card__body">
-            <h3 class="product-card__title"><a class="product-card__link" href="product.html">Блендер PowerMix 900</a></h3>
-            <p class="product-card__description">Погружной блендер на 900 Вт</p>
-            <p class="product-card__price">4 590 руб.</p>
-            <button class="button product-card__order" type="button" data-product="Блендер PowerMix 900">Заказать</button>
+          <div class="products-grid">
+          <article class="product-card">
+            <span class="product-card__badge">Бестселлер</span>
+            <img class="product-card__image" src="images/baccarat-640.jpg" srcset="images/baccarat-480.jpg 480w, images/baccarat-640.jpg 640w, images/baccarat-960.jpg 960w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" width="640" height="480" loading="lazy" alt="Флакон Baccarat Rouge 540 в тёплых янтарных тонах">
+            <div class="product-card__body">
+              <p class="product-card__brand">MAISON FRANCIS KURKDJIAN</p>
+              <h3 class="product-card__title"><a class="product-card__link" href="product.html">Baccarat Rouge 540</a></h3>
+              <p class="product-card__description">Янтарь, шафран и благородная древесина создают тёплое, узнаваемое звучание.</p>
+              <dl class="product-card__meta">
+                <div><dt>Стойкость</dt><dd>8–12 ч</dd></div>
+                <div><dt>Шлейф</dt><dd>Насыщенный</dd></div>
+              </dl>
+              <p class="product-card__price">24 900 руб.</p>
+              <div class="product-card__actions">
+                <a class="text-link" href="product.html">Изучить аромат <span aria-hidden="true">↗</span></a>
+                <button class="button button--small product-card__order" type="button" data-product="Baccarat Rouge 540">Заказать</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <span class="product-card__badge">Любимец</span>
+            <img class="product-card__image" src="images/libre-640.jpg" srcset="images/libre-480.jpg 480w, images/libre-640.jpg 640w, images/libre-960.jpg 960w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" width="640" height="480" loading="lazy" alt="Флакон Libre Eau de Parfum на песочном фоне">
+            <div class="product-card__body">
+              <p class="product-card__brand">YVES SAINT LAURENT</p>
+              <h3 class="product-card__title"><a class="product-card__link" href="product.html">Libre Eau de Parfum</a></h3>
+              <p class="product-card__description">Контраст лаванды и апельсинового цвета с мягким ванильным финалом.</p>
+              <dl class="product-card__meta">
+                <div><dt>Стойкость</dt><dd>7–10 ч</dd></div>
+                <div><dt>Шлейф</dt><dd>Заметный</dd></div>
+              </dl>
+              <p class="product-card__price">12 500 руб.</p>
+              <div class="product-card__actions">
+                <a class="text-link" href="product.html">Изучить аромат <span aria-hidden="true">↗</span></a>
+                <button class="button button--small product-card__order" type="button" data-product="Libre Eau de Parfum">Заказать</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card product-card--new">
+            <span class="product-card__badge">Свежий выбор</span>
+            <img class="product-card__image" src="images/woodsage-640.jpg" srcset="images/woodsage-480.jpg 480w, images/woodsage-640.jpg 640w, images/woodsage-960.jpg 960w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" width="640" height="480" loading="lazy" alt="Флакон Wood Sage & Sea Salt в зелёных тонах">
+            <div class="product-card__body">
+              <p class="product-card__brand">JO MALONE LONDON</p>
+              <h3 class="product-card__title"><a class="product-card__link" href="product.html">Wood Sage & Sea Salt</a></h3>
+              <p class="product-card__description">Морской воздух, шалфей и минеральная свежесть на древесной основе.</p>
+              <dl class="product-card__meta">
+                <div><dt>Стойкость</dt><dd>4–6 ч</dd></div>
+                <div><dt>Шлейф</dt><dd>Деликатный</dd></div>
+              </dl>
+              <p class="product-card__price">9 800 руб.</p>
+              <div class="product-card__actions">
+                <a class="text-link" href="product.html">Изучить аромат <span aria-hidden="true">↗</span></a>
+                <button class="button button--small product-card__order" type="button" data-product="Wood Sage & Sea Salt">Заказать</button>
+              </div>
+            </div>
+          </article>
           </div>
-        </article>
-        <article class="product-card product-card--discount">
-          <span class="product-card__badge">Скидка</span>
-          <img class="product-card__image" src="images/product-3-640.jpg"
-           srcset="images/product-3-480.jpg 480w, images/product-3-640.jpg 640w, images/product-3-960.jpg 960w"
-           sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw" width="640" height="480" loading="lazy" alt="Чайник Smart Kettle на розовом фоне">
-          <div class="product-card__body">
-            <h3 class="product-card__title"><a class="product-card__link" href="product.html">Чайник Smart Kettle</a></h3>
-            <p class="product-card__description">Электрочайник с регулировкой температуры</p>
-            <p class="product-card__price">3 290 руб.</p>
-            <button class="button product-card__order" type="button" data-product="Чайник Smart Kettle">Заказать</button>
-          </div>
-        </article>
-        </div>
-      </section>
-      <aside class="info-box" aria-labelledby="info-title">
-        <h2 class="info-box__title" id="info-title">Полезная информация</h2>
-        <p>Заявки принимаются ежедневно. Менеджер свяжется с вами в течение рабочего дня.</p>
-        <a href="order.html">Оставить заявку</a>
-      </aside>
+        </section>
+        <aside class="info-box" aria-labelledby="info-title">
+          <p class="eyebrow">Не знаете, с чего начать?</p>
+          <h2 class="info-box__title" id="info-title">Ваш аромат ближе, <em>чем кажется.</em></h2>
+          <p>Ответьте на несколько вопросов о ваших предпочтениях, и мы подберём подходящие варианты.</p>
+          <a class="button" href="order.html">Подобрать аромат <span aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
     </div>
 
+    <section class="quote" aria-label="Цитата">
+      <div class="container">
+        <blockquote class="quote__text">
+          <p>Парфюм — это точка, которую ставит <em>ваше присутствие.</em></p>
+          <footer class="quote__author">О философии аромата</footer>
+        </blockquote>
+      </div>
+    </section>
+
     <section class="section js-check" aria-labelledby="js-check-title">
-      <h2 id="js-check-title">Проверка JavaScript</h2>
-      <p class="js-message">JavaScript пока не выполнился.</p>
-      <pre class="product-output" aria-live="polite"></pre>
+      <div class="container">
+        <p class="eyebrow">JavaScript</p>
+        <h2 class="section__title" id="js-check-title">Аромат дня</h2>
+        <p class="js-message">JavaScript пока не выполнился.</p>
+        <pre class="product-output" aria-live="polite"></pre>
+      </div>
     </section>
   </main>
   <footer class="site-footer">
-    <nav class="footer-nav" aria-label="Разделы главной страницы">
-      <ul class="footer-nav__list">
-        <li><a class="footer-nav__link" href="index.html#advantages">Преимущества</a></li>
-        <li><a class="footer-nav__link" href="index.html#popular">Популярные товары</a></li>
-      </ul>
-    </nav>
-    <p class="site-footer__text">&copy; 2026 Учебный проект. Комаров Никита К., ЭФБО-10-25</p>
+    <div class="site-footer__inner">
+      <div class="site-footer__about">
+        <p class="site-footer__logo">Аромат<span class="site-header__logo-accent">ека</span></p>
+        <p class="site-footer__text">Ваш личный гид по миру парфюмерии. Учебный проект.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <h2 class="footer-nav__title">Разделы</h2>
+        <ul class="footer-nav__list">
+          <li><a class="footer-nav__link" href="index.html">Главная</a></li>
+          <li><a class="footer-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="footer-nav__link" href="index.html#advantages">Почему Ароматека</a></li>
+          <li><a class="footer-nav__link" href="index.html#popular">Выбор редакции</a></li>
+        </ul>
+      </nav>
+      <div class="site-footer__contacts">
+        <h2 class="footer-nav__title">Контакты</h2>
+        <p class="site-footer__text"><a class="footer-nav__link" href="mailto:hello@aromateka.ru">hello@aromateka.ru</a></p>
+      </div>
+    </div>
+    <p class="site-footer__copy">&copy; 2026 Ароматека. Учебный проект. Комаров Никита К., ЭФБО-10-25</p>
   </footer>
 
   <dialog class="order-dialog" aria-labelledby="order-dialog-title">
     <div class="order-dialog__header">
-      <h2 class="order-dialog__title" id="order-dialog-title">Форма заявки</h2>
+      <h2 class="order-dialog__title" id="order-dialog-title">Заявка на аромат</h2>
       <button class="order-dialog__close" type="button" aria-label="Закрыть окно"><span aria-hidden="true">×</span></button>
     </div>
     <form class="order-form" action="#" method="dialog">
       <input type="hidden" name="product" id="dialog-product">
-      <p class="order-form__note order-form__group--wide">Товар: <strong class="order-dialog__product">не выбран</strong>. Поля со звёздочкой обязательны.</p>
+      <p class="order-form__note order-form__group--wide">Аромат: <strong class="order-dialog__product">не выбран</strong>. Поля со звёздочкой обязательны.</p>
       <div class="order-form__group">
         <label class="order-form__label" for="dialog-name">Имя *</label>
         <input class="order-form__input" id="dialog-name" name="name" type="text" autocomplete="name" required minlength="2">
@@ -138,14 +208,6 @@
       <div class="order-form__group">
         <label class="order-form__label" for="dialog-date">Желаемая дата</label>
         <input class="order-form__input" id="dialog-date" name="date" type="date">
-      </div>
-      <div class="order-form__group order-form__group--wide">
-        <label class="order-form__label" for="dialog-topic">Тема заявки</label>
-        <select class="order-form__select" id="dialog-topic" name="topic">
-          <option>Покупка товара</option>
-          <option>Консультация</option>
-          <option>Гарантия и сервис</option>
-        </select>
       </div>
       <div class="order-form__group order-form__group--wide">
         <label class="order-form__label" for="dialog-comment">Комментарий</label>

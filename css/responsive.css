@@ -1,80 +1,64 @@
 /*
-Адаптивные стили для контрольной работы №3.
-Подход: Mobile First.
-Базовые стили (style.css) рассчитаны на мобильный экран.
-Расширения добавляются через min-width медиазапросы.
+Адаптивные стили (КР №3 / ПР №12, 14).
+Подход: Mobile First. Базовые стили в style.css рассчитаны на мобильный экран,
+здесь они расширяются через min-width медиазапросы: 640, 768, 900, 1024, 1200 px.
 */
 
-*,
-*::before,
-*::after { box-sizing: border-box; }
-
 html { scroll-behavior: smooth; }
-
-img,
-video { max-width: 100%; height: auto; }
-
+img, video { max-width: 100%; height: auto; }
 body { overflow-x: hidden; }
-
-.section { padding-block: clamp(8px, 2vw, 24px); }
-
-/* Навигация: колонка → строка */
-@media (min-width: 768px) {
-  .site-header__inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); }
-  .site-header__logo { margin-bottom: 0; }
-  .site-nav__list { flex-direction: row; flex-wrap: wrap; align-items: center; }
-  .back-to-top { right: 32px; bottom: 32px; }
-}
-
-/* Sticky-шапка только на планшете и больше */
-.site-header { position: static; }
-@media (min-width: 768px) {
-  .site-header { position: sticky; top: 0; z-index: 100; }
-}
 :target { scroll-margin-top: 96px; }
 
-/* Преимущества */
+/* Планшет: шапка в строку, липкое меню */
 @media (min-width: 768px) {
+  .site-header { position: sticky; top: 0; z-index: 100; }
+  .site-header__inner { flex-wrap: nowrap; }
+  .back-to-top { right: 32px; bottom: 32px; }
   .advantages { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .notes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .product-page { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-form--page { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-form--page .order-form__group--wide,
+  .order-dialog .order-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .order-form__group--wide { grid-column: 1 / -1; }
+  .site-footer__inner { grid-template-columns: 2fr 1fr 1fr; }
+  .contacts-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* Hero */
+/* Hero: текст + изображение */
 @media (min-width: 900px) {
-  .hero { grid-template-columns: minmax(0, 1fr) minmax(320px, 520px); }
-}
-
-/* Главная: контент + aside */
-@media (min-width: 1024px) {
-  .page-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: var(--space-lg); align-items: start; }
+  .hero__inner { grid-template-columns: minmax(0, 1fr) minmax(320px, 490px); }
+  .hero__picture { margin-inline: 0 0; margin-left: auto; }
 }
 
 /* Сетка карточек */
 @media (min-width: 640px) {
   .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
 @media (min-width: 1024px) {
   .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
-
-/* Каталог: фильтр сверху → сбоку */
-.catalog-filters { order: -1; }
-@media (min-width: 1024px) {
+  .page-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: var(--space-lg); align-items: start; }
+  .page-layout .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .catalog-layout {
-    grid-template-columns: 280px minmax(0, 1fr);
+    grid-template-columns: 260px minmax(0, 1fr);
     grid-template-areas: "filters products";
     align-items: start;
   }
-  .catalog-filters { grid-area: filters; position: sticky; top: 88px; order: initial; }
+  .catalog-filters { grid-area: filters; position: sticky; top: 100px; }
   .catalog-products { grid-area: products; }
 }
 
-/* Страница товара */
-@media (min-width: 768px) {
-  .product-page { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+@media (min-width: 1200px) {
+  .page-layout .products-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .page-layout { grid-template-columns: minmax(0, 1fr) 280px; }
 }
 
-/* Форма: 1 колонка → 2 колонки */
-@media (min-width: 768px) {
-  .order-form { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .order-form__group--wide { grid-column: 1 / -1; }
+/* Фильтры в каталоге на мобильном — над списком */
+.catalog-filters { order: -1; }
+@media (min-width: 1024px) { .catalog-filters { order: initial; } }
+
+/* Уважение настроек «уменьшить анимацию» */
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
 }

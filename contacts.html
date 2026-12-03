@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Контакты — Учебный магазин</title>
-  <meta name="description" content="Контакты учебного интернет-магазина: телефон, e-mail, адрес и часы работы.">
+  <title>Контакты — Ароматека</title>
+  <meta name="description" content="Контакты Ароматеки: почта, телефон, адрес и форма обратной связи.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <script src="js/data.js" defer></script>
@@ -14,45 +17,89 @@
   <a class="skip-link" href="#main">Перейти к основному содержимому</a>
   <header class="site-header">
     <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">Учебный магазин</a>
+      <a class="site-header__logo" href="index.html">Аромат<span class="site-header__logo-accent">ека</span><small class="site-header__tagline">Гид по миру ароматов</small></a>
       <nav class="site-nav" aria-label="Основная навигация">
         <ul class="site-nav__list">
-        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
-        <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
-        <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="contacts.html" aria-current="page">Контакты</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="about.html">О нас</a></li>
+          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="contacts.html" aria-current="page">Контакты</a></li>
         </ul>
       </nav>
+      <a class="button button--small site-header__cta" href="order.html">Подобрать аромат <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-  <main id="main" class="main">
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-      <ol class="breadcrumbs__list">
-        <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
-        <li class="breadcrumbs__item" aria-current="page">Контакты</li>
-      </ol>
-    </nav>
-    <h1>Контакты</h1>
-    <section class="section" aria-labelledby="contacts-title">
-      <h2 id="contacts-title">Как с нами связаться</h2>
-      <ul class="contacts-list">
-        <li>Телефон: <a href="tel:+79000000000">+7 900 000-00-00</a></li>
-        <li>E-mail: <a href="mailto:shop@example.com">shop@example.com</a></li>
-        <li>Адрес: Москва, учебная улица, 1</li>
-        <li>Часы работы: ежедневно с 9:00 до 18:00</li>
-      </ul>
-      <p>Если у вас есть вопрос по товару, <a href="order.html">оставьте заявку</a>.</p>
+  <main id="main">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <ol class="breadcrumbs__list">
+          <li class="breadcrumbs__item"><a class="breadcrumbs__link" href="index.html">Главная</a></li>
+          <li class="breadcrumbs__item" aria-current="page">Контакты</li>
+        </ol>
+      </nav>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Контакты</p>
+        <h1 class="page-hero__title">Свяжитесь <em>с нами</em></h1>
+        <p class="page-hero__text">Ответим на вопросы об ароматах, стойкости и подборе. Напишите нам или оставьте заявку.</p>
+      </div>
     </section>
+    <div class="container section contacts-layout">
+      <section aria-labelledby="contacts-title">
+        <h2 class="section__title section__title--small" id="contacts-title">Как с нами связаться</h2>
+        <ul class="contacts-list">
+          <li>Электронная почта: <a href="mailto:hello@aromateka.ru">hello@aromateka.ru</a></li>
+          <li>Телефон: <a href="tel:+79000000000">+7 900 000-00-00</a></li>
+          <li>Адрес: Москва, учебная улица, 1</li>
+          <li>Часы работы: ежедневно с 10:00 до 20:00</li>
+        </ul>
+        <p>Хотите, чтобы мы подобрали аромат? <a href="order.html">Оставьте заявку</a>.</p>
+      </section>
+      <section aria-labelledby="feedback-title">
+        <h2 class="section__title section__title--small" id="feedback-title">Форма обратной связи</h2>
+        <form class="order-form order-form--single" action="#" method="post">
+          <div class="order-form__group">
+            <label class="order-form__label" for="fb-name">Имя *</label>
+            <input class="order-form__input" id="fb-name" name="name" type="text" autocomplete="name" required minlength="2">
+          </div>
+          <div class="order-form__group">
+            <label class="order-form__label" for="fb-email">E-mail *</label>
+            <input class="order-form__input" id="fb-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="order-form__group">
+            <label class="order-form__label" for="fb-message">Сообщение *</label>
+            <textarea class="order-form__textarea" id="fb-message" name="message" required maxlength="500"></textarea>
+          </div>
+          <div class="order-form__group order-form__group--check">
+            <input id="fb-agree" name="agree" type="checkbox" required>
+            <label for="fb-agree">Согласен на обработку персональных данных *</label>
+          </div>
+          <p class="order-form__status" role="status"></p>
+          <button class="button" type="submit">Отправить</button>
+        </form>
+      </section>
+    </div>
   </main>
   <footer class="site-footer">
-    <nav class="footer-nav" aria-label="Разделы главной страницы">
-      <ul class="footer-nav__list">
-        <li><a class="footer-nav__link" href="index.html#advantages">Преимущества</a></li>
-        <li><a class="footer-nav__link" href="index.html#popular">Популярные товары</a></li>
-      </ul>
-    </nav>
-    <p class="site-footer__text">&copy; 2026 Учебный проект. Комаров Никита К., ЭФБО-10-25</p>
+    <div class="site-footer__inner">
+      <div class="site-footer__about">
+        <p class="site-footer__logo">Аромат<span class="site-header__logo-accent">ека</span></p>
+        <p class="site-footer__text">Ваш личный гид по миру парфюмерии. Учебный проект.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <h2 class="footer-nav__title">Разделы</h2>
+        <ul class="footer-nav__list">
+          <li><a class="footer-nav__link" href="index.html">Главная</a></li>
+          <li><a class="footer-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="footer-nav__link" href="index.html#advantages">Почему Ароматека</a></li>
+          <li><a class="footer-nav__link" href="index.html#popular">Выбор редакции</a></li>
+        </ul>
+      </nav>
+      <div class="site-footer__contacts">
+        <h2 class="footer-nav__title">Контакты</h2>
+        <p class="site-footer__text"><a class="footer-nav__link" href="mailto:hello@aromateka.ru">hello@aromateka.ru</a></p>
+      </div>
+    </div>
+    <p class="site-footer__copy">&copy; 2026 Ароматека. Учебный проект. Комаров Никита К., ЭФБО-10-25</p>
   </footer>
   <button class="back-to-top" type="button" aria-label="Наверх" hidden><span aria-hidden="true">↑</span></button>
 </body>

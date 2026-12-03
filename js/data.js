@@ -1,10 +1,11 @@
-// Данные учебного магазина: объект товара (ПР15)
+// Данные учебного магазина «Ароматека»: объект товара (ПР15)
 const product = {
   id: 1,
-  title: 'Кофемашина Barista Home',
-  category: 'kitchen',
-  price: 19990,
+  title: 'Baccarat Rouge 540',
+  brand: 'Maison Francis Kurkdjian',
+  category: 'oriental',
+  price: 24900,
   discountPercent: 10,
-  rating: 4.7,
+  rating: 4.9,
   isAvailable: true
 };
