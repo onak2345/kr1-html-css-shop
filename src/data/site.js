@@ -1,8 +1,8 @@
 // Контактные данные магазина. Замените значения на реальные.
 export const site = {
   name: 'Технодом',
-  phone: '+7 900 000-00-00',
-  phoneHref: 'tel:+79000000000',
+  phone: '+7 495 728-46-19',
+  phoneHref: 'tel:+74957284619',
   email: 'hello@technodom.example',
   hours: 'Ежедневно, 9:00–20:00',
   address: 'Москва, ул. Примерная, 1',

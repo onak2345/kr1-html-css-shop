@@ -70,12 +70,7 @@ export function Home({ onOrder, section }) {
         </div>
       </div>
 
-      <section className="promo" aria-labelledby="promo-title">
-        <div className="container promo__inner">
-          <h2 className="promo__title" id="promo-title">Скидка <em>10%</em> на первую заявку</h2>
-          <a className="button button--light" href="#/order">Получить скидку <span aria-hidden="true">↗</span></a>
-        </div>
-      </section>
+      
     </>
   );
 }
