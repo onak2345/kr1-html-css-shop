@@ -403,3 +403,40 @@ h1 em, h2 em { font-style: normal; color: var(--color-accent); }
 /* ===== Строка с итоговой ценой (вывод JavaScript через textContent) ===== */
 .product-output { margin: 0; font-weight: 700; color: var(--color-success); }
 .product-output:empty { display: none; }
+
+/* ===== Верхняя полоса с контактами (телефон, часы работы, почта) ===== */
+.topbar { color: #e8f0f7; background-color: var(--color-dark); font-size: 0.8125rem; }
+.topbar__list { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px var(--space-lg); padding: 8px 0; margin-block: 0; list-style: none; }
+.topbar__item { display: flex; align-items: center; gap: 8px; }
+.topbar__item svg { flex: none; color: #8fc1e8; }
+.topbar__link { color: #ffffff; text-decoration: none; }
+.topbar__link:hover { color: #ffffff; text-decoration: underline; }
+.topbar :focus-visible { outline-color: #ffffff; }
+
+/* ===== Список контактов со значками ===== */
+.contact-list { display: grid; gap: var(--space-sm); padding: 0; margin: 0 0 var(--space-md); list-style: none; }
+.contact-list__item { display: flex; align-items: flex-start; gap: var(--space-sm); font-size: 0.9375rem; }
+.contact-list__item svg { flex: none; margin-top: 3px; color: var(--color-accent); }
+.contact-list--dark .contact-list__item { color: #d3dee8; }
+.contact-list--dark .contact-list__item svg { color: #8fc1e8; }
+.contact-list--dark a { color: #d3dee8; text-decoration: none; }
+.contact-list--dark a:hover { color: #ffffff; text-decoration: underline; }
+.contact-list--dark :focus-visible { outline-color: #ffffff; }
+.contact-list--page .contact-list__item { font-size: 1.0625rem; }
+
+/* ===== Низ подвала: соцсети, самовывоз, карта ===== */
+.footer-bottom { display: grid; gap: var(--space-xl); width: min(100%, 1200px); padding-top: var(--space-xl); margin: var(--space-xl) auto 0; border-top: 1px solid #34465a; }
+.footer-bottom .footer-nav__title { display: flex; align-items: center; gap: var(--space-xs); }
+.footer-bottom svg { color: #8fc1e8; }
+.footer-bottom__block .site-footer__text { margin-bottom: var(--space-xs); }
+.footer-bottom .footer-nav__link { text-decoration: underline; }
+.footer-bottom :focus-visible, .site-footer :focus-visible { outline-color: #ffffff; }
+.social-list { display: flex; flex-wrap: wrap; gap: var(--space-md); padding: 0; margin: 0; list-style: none; }
+.social-list__link { display: inline-flex; align-items: center; gap: var(--space-sm); padding: 6px; color: #f2f6fa; text-decoration: none; }
+.social-list__link:hover { color: #ffffff; text-decoration: underline; }
+.map { display: block; width: 100%; height: 220px; margin-bottom: var(--space-xs); border: 0; border-radius: var(--radius-md); background-color: #dbe7f1; }
+
+/* ===== Цены, счётчик ===== */
+.product-card__old-price { margin-left: var(--space-sm); font-family: var(--font-sans); font-size: 0.875rem; font-weight: 400; color: var(--color-muted); }
+.product-page__price .product-card__old-price { font-size: 1.125rem; }
+.catalog-count { margin-top: 0; color: var(--color-muted); }
